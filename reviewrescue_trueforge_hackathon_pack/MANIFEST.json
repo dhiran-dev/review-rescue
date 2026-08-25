@@ -1,0 +1,101 @@
+{
+  "pack": "ReviewRescue TrueForge Hackathon Pack",
+  "fact_checked": "2026-08-25",
+  "files": [
+    {
+      "path": "00_README.md",
+      "bytes": 2300,
+      "sha256": "002c96b435f3c56ba6ea82e735b4cc790db20e70aa663fb440342a2f70613054"
+    },
+    {
+      "path": "01_HACKATHON_RULES_FACTCHECK.md",
+      "bytes": 2466,
+      "sha256": "1e068b474e6ebc0140f803427148edc0c0365648f0925505c819c391f62ae9d2"
+    },
+    {
+      "path": "02_JUDGING_AND_PRIZE_STRATEGY.md",
+      "bytes": 1890,
+      "sha256": "4a55f15c674cb280cc2b82f4e82c75bba38a6cbd8e64b855de15fb74852ad139"
+    },
+    {
+      "path": "03_QODO_WORKFLOW.md",
+      "bytes": 1581,
+      "sha256": "141dac6c8e3803ed392beae547c8a0650630bdd6a2283f527231fff85f13077d"
+    },
+    {
+      "path": "04_REVIEWRESCUE_SCOPE.md",
+      "bytes": 2175,
+      "sha256": "14d66c08690605f984500c53ba823ade7e986e3ab4e973fca42395b180aca299"
+    },
+    {
+      "path": "05_TRUEFORGE_ARCHITECTURE.md",
+      "bytes": 2561,
+      "sha256": "21e3cd0b4712f7f76eaeeb2d01f9bcb601c2ee5b9362eca741fe9f7401756cb2"
+    },
+    {
+      "path": "06_ASC_CLI_MCP_INTEGRATION.md",
+      "bytes": 2610,
+      "sha256": "6b7aa3bd5b9acc3e18327aaa5b8e73ad7b45ca63ef7d7d45a4101bb17b12cf0b"
+    },
+    {
+      "path": "07_IMPLEMENTATION_PLAN.md",
+      "bytes": 2088,
+      "sha256": "27a7a7c837aad8de3a0d3191e1d930cc4f51ac1c5a0769d389cf700c341396cc"
+    },
+    {
+      "path": "08_SECURITY_AND_ADVERSARIAL_REVIEW.md",
+      "bytes": 2265,
+      "sha256": "22653d79ac75591cbac2dc581cce84b4d91bef2154b2290dc0b63b074504942c"
+    },
+    {
+      "path": "09_DEMO_AND_SUBMISSION_CHECKLIST.md",
+      "bytes": 1617,
+      "sha256": "01a692ec72e491a5cc0839cba9e9869f9b9fafe4603882c6381567dbf97d12c4"
+    },
+    {
+      "path": "10_SOURCE_REGISTER.md",
+      "bytes": 3429,
+      "sha256": "1725a96a9aa90fa548c7d1d029e35d75ed2adac451f5be37fbc68d0bc1b2a511"
+    },
+    {
+      "path": "examples/.env.example",
+      "bytes": 341,
+      "sha256": "b800ea1d35958c34114cb605a9a5fb6b796ff2492607da02f575e9aeaa90b429"
+    },
+    {
+      "path": "examples/.pr_agent.toml",
+      "bytes": 702,
+      "sha256": "1409530c558b5e95ba697d0412bfe0105854019c4574e5d387f666302acc9333"
+    },
+    {
+      "path": "examples/AGENTS.md",
+      "bytes": 618,
+      "sha256": "ffda9b11c73cdc1b718a0566a26f11c1b85e8100d63c654a7289e1c7b2e1a569"
+    },
+    {
+      "path": "examples/AI_USAGE.md",
+      "bytes": 566,
+      "sha256": "21b5620d3170fa212aee070b7200432335db24ced332d0ba124673a22867de36"
+    },
+    {
+      "path": "examples/APP_STORE_MCP_TOOL_CONTRACTS.md",
+      "bytes": 878,
+      "sha256": "72eb3a8c38b8e6f1e24048abb7cbd380b3560cd9bf4b033c807645daa93f2dc5"
+    },
+    {
+      "path": "examples/README_TEMPLATE.md",
+      "bytes": 975,
+      "sha256": "91ac775bbbab55fc0808b1ff1a5c763eccb6c69f40de55218836f42e1f49d297"
+    },
+    {
+      "path": "examples/evidence.schema.json",
+      "bytes": 2061,
+      "sha256": "28d4f05db0bc82b3826ef7d5accfd49d1d3119dbd73df2fb7724026c85827464"
+    },
+    {
+      "path": "examples/trueforge-agent-spec.example.json",
+      "bytes": 1724,
+      "sha256": "3e1730964f1dac17e7217bdde3a2d7a85eee64acf4f9e04879dcb9d4448d7fd9"
+    }
+  ]
+}

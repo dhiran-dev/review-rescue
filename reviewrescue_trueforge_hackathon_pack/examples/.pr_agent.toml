@@ -1,0 +1,29 @@
+[pr_reviewer]
+require_tests_review = true
+require_security_review = true
+num_max_findings = 5
+extra_instructions = """
+Prioritize concrete defects involving secret handling, command injection, MCP tool scope,
+approval boundaries, untrusted repository content, deterministic tests, and error handling.
+Do not report style-only preferences as blocking issues.
+"""
+
+[pr_description]
+enable_pr_description = true
+enable_pr_diagram = true
+publish_labels = true
+
+[pr_code_suggestions]
+focus_only_on_problems = true
+
+[github_app]
+pr_commands = [
+  "/describe --pr_description.final_update_message=false",
+  "/review",
+  "/improve",
+]
+handle_push_trigger = true
+push_commands = [
+  "/describe",
+  "/review",
+]

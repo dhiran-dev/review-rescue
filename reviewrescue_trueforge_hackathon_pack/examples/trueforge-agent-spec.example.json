@@ -1,0 +1,72 @@
+{
+  "name": "reviewrescue",
+  "manifest": {
+    "model": {
+      "name": "openai/REPLACE_WITH_MODEL",
+      "params": {
+        "temperature": 0.1
+      }
+    },
+    "instructions": "Diagnose one Expo App Store rejection, generate and verify a minimal remediation, present evidence, and require approval before every external write. Refuse when evidence is insufficient.",
+    "mcp_servers": [
+      {
+        "name": "github",
+        "enable_tools": [
+          "@all"
+        ],
+        "require_approval_for_tools": [
+          "create_branch",
+          "create_or_update_file",
+          "create_pull_request"
+        ],
+        "preload": false
+      },
+      {
+        "name": "reviewrescue-appstore",
+        "enable_tools": [
+          "get_review_status",
+          "get_submission_diagnostics",
+          "get_review_details",
+          "get_app_metadata",
+          "plan_review_notes_update",
+          "plan_metadata_patch",
+          "apply_review_notes_update",
+          "apply_metadata_patch"
+        ],
+        "require_approval_for_tools": [
+          "apply_review_notes_update",
+          "apply_metadata_patch"
+        ],
+        "preload": false
+      }
+    ],
+    "skills": [
+      {
+        "name": "reviewrescue-policy"
+      }
+    ],
+    "config": {
+      "sandbox": {
+        "enabled": true
+      },
+      "generative_ui": {
+        "enabled": true
+      },
+      "ask_user_questions": {
+        "enabled": true
+      },
+      "dynamic_sub_agents": {
+        "enabled": true
+      },
+      "context_management": {
+        "compaction": {
+          "enabled": true
+        },
+        "large_tool_response": {
+          "enabled": true
+        }
+      },
+      "iteration_limit": 50
+    }
+  }
+}

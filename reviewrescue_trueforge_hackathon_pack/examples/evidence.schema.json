@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reviewrescue.dev/schemas/evidence.schema.json",
+  "title": "ReviewRescueEvidence",
+  "type": "object",
+  "required": [
+    "caseId",
+    "rejection",
+    "classification",
+    "rootCause",
+    "changes",
+    "checks",
+    "limitations",
+    "approval"
+  ],
+  "properties": {
+    "caseId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rejection": {
+      "type": "object",
+      "required": [
+        "source",
+        "textHash"
+      ],
+      "properties": {
+        "source": {
+          "enum": [
+            "synthetic",
+            "pasted",
+            "owned-asc"
+          ]
+        },
+        "textHash": {
+          "type": "string"
+        },
+        "guideline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "classification": {
+      "enum": [
+        "CODE_FIXABLE",
+        "METADATA_FIXABLE",
+        "CODE_AND_METADATA_FIXABLE",
+        "EVIDENCE_REQUIRED",
+        "PRODUCT_DECISION_REQUIRED",
+        "LEGAL_OR_POLICY_REVIEW",
+        "INSUFFICIENT_INFORMATION"
+      ]
+    },
+    "rootCause": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": [
+        "required",
+        "status"
+      ],
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "not-requested",
+            "pending",
+            "approved",
+            "denied"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
